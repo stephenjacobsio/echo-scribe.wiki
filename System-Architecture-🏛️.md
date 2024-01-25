@@ -36,7 +36,3 @@ EchoScribe employs a microservices architecture to provide a scalable, flexible,
 
 - [Microservices: Architecture and Design](https://martinfowler.com/articles/microservices.html) - Comprehensive insights into microservices by Martin Fowler.
 - [Designing Distributed Systems](https://azure.microsoft.com/en-us/resources/designing-distributed-systems/) - Patterns and practices for building reliable distributed systems.
-
----
-
-🔙 Return to [Homepage](Home)
