@@ -1,4 +1,4 @@
-# Welcome to the EchoScribe Wiki 📘
+# Project Summary 📘
 
 EchoScribe is a microservices-based blogging platform, showcasing the latest in development methodologies and technologies 🚀. This Wiki is designed to be your comprehensive guide, detailing all aspects of EchoScribe's development, infrastructure, and operational strategies.
 
