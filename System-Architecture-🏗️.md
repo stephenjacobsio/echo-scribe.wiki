@@ -1,5 +1,3 @@
-# System Architecture 🏗️
-
 Welcome to the System Architecture section of the EchoScribe Wiki. Here, we detail the overarching structure of the EchoScribe application, focusing on how the system is designed and how its various components interact.
 
 ## Overview
