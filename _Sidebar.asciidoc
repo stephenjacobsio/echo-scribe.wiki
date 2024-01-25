@@ -1,0 +1,14 @@
+/////
+Sidebar
+/////
+[sidebar#customSidebar]
+--
+[.sidebar-title]
+📘 Additional Resources
+
+* link:FAQs[FAQs]
+* link:Troubleshooting-Guide[Troubleshooting Guide]
+* link:Advanced-Configuration[Advanced Configuration]
+* link:User-Stories[User Stories]
+* link:Development-Guidelines[Development Guidelines]
+* link:Code-Review-Process[Code Review Process]
